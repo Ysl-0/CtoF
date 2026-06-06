@@ -1,0 +1,4 @@
+echo build/ > .gitignore
+echo *.exe >> .gitignore
+echo *.o >> .gitignore
+echo CMakeFiles/ >> .gitignore

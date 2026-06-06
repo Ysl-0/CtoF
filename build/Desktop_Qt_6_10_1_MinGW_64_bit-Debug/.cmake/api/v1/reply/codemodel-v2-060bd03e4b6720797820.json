@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-e9848cf85eba02b80022.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CtoF",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "CtoF::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-CtoF-Debug-c541f0dde2c0f5760149.json",
+					"name" : "CtoF",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "CtoF_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-CtoF_autogen-Debug-9db9880b2916638c2d45.json",
+					"name" : "CtoF_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "CtoF_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-CtoF_autogen_timestamp_deps-Debug-14c0a3078b9536ab3596.json",
+					"name" : "CtoF_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/learn/CtoF/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug",
+		"source" : "E:/learn/CtoF"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
